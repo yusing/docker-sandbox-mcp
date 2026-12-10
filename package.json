@@ -25,5 +25,10 @@
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
+  "overrides": {
+    "@docker/sandboxes": {
+      "undici": "6.29.2"
+    }
+  },
   "license": "MIT"
 }
